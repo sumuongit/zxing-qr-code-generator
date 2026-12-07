@@ -2,12 +2,12 @@
 
 A web-based QR code generation and decoding application built with C#, ASP.NET and the ZXing .NET library.
 
-The application allows users to generate customised QR codes with different colours and optional embedded logos or images. It also supports decoding QR codes to retrieve their original content.
+The application allows users to generate customised QR codes with different colors and optional embedded logos or images. It also supports decoding QR codes to retrieve their original content.
 
 ## Features
 
 - **QR Code Generation:** Generate QR codes from text or other supported content.
-- **Custom Colours:** Create QR codes with customised foreground colours.
+- **Custom Colors:** Create QR codes with customized foreground colors.
 - **Embedded Logo:** Add a logo or image inside the generated QR code.
 - **QR Code Decoding:** Read generated or uploaded QR code images and retrieve their encoded content.
 - **Image Output:** Save generated QR code images for later use.
@@ -80,9 +80,9 @@ Generated QR code images are saved in the application's designated [QR Code Imag
 ## How It Works
 
 1. Enter the content that needs to be encoded.
-2. Select the available QR code customisation options.
+2. Select the available QR code customization options.
 3. Generate the QR code.
-4. Optionally add a logo or image and customise the QR code colour.
+4. Optionally add a logo or image and customise the QR code color.
 5. Use the decoder functionality to read the encoded content from a QR code image.
 
 ## License
