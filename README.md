@@ -2,7 +2,7 @@
 
 A web-based QR code generation and decoding application built with C#, ASP.NET and the ZXing .NET library.
 
-The application allows users to generate customised QR codes with different colors and optional embedded logos or images. It also supports decoding QR codes to retrieve their original content.
+The application allows users to generate customized QR codes with different colors and optional embedded logos or images. It also supports decoding QR codes to retrieve their original content.
 
 ## Features
 
